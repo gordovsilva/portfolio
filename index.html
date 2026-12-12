@@ -243,6 +243,94 @@
       <article class="entry">
         <div class="entry-rail">
           Fall 2026
+          <span class="place">Team of 4 &middot; Unity</span>
+        </div>
+        <div>
+          <h3 class="entry-title">Lightbound</h3>
+          <p class="entry-role">A Metroidvania where your health is your light, and your light is your ammo</p>
+          <ul>
+            <li>Built a 2D pixel-art Metroidvania with a four-person team over six weeks. You play a small living flame climbing a frozen cave world to relight a dark tower, and <strong>one resource does three jobs</strong>: your fire is your health, it lights the way, and it's what you spend. It burns down on its own &mdash; the flame shrinks, the light dims, the edges close in &mdash; and sprinting, double jumping, blinking and throwing fireballs all burn more of it. The world answers to heat: fireballs melt ice, fire spreads between wooden crates, touching ice drains you ten times faster, and water puts you out for good. At the top of the tower you flare up until your own flame burns out, and that is what relights it.</li>
+            <li>Helped with roughly <strong>6,800 of the team's 8,600 lines of C#</strong> across 25+ scripts, covering movement and the Blink ability, the camera, particle effects, enemies, menus and the opening sequence, and shaped the main map and tutorial level from playtest feedback.</li>
+            <li>Revamped Blink, a short fiery dash through gaps too narrow to walk through, <strong>forgiving rather than precise</strong>. It travels an eased 0.18-second path instead of teleporting, so the camera can follow and a trail can draw. Before it fires, it checks ahead for room: if the player wouldn't fit where the dash ends, it carries through to the far side, backs off, or lifts them onto the floor, so they never end up stuck in rock. If the way straight ahead is blocked, it lines up with a gap up to a unit above or below, so hitting one doesn't take a pixel-perfect jump.</li>
+            <li>Wrote a level-load pass that <strong>finds every gap only Blink can fit through</strong> and marks it with a stalactite and stalagmite cut from the neighboring tile's own sprite, with an ember glowing between them. Level designers never place one by hand, and a marker disappears if the floor or ceiling it hangs from burns away.</li>
+            <li>Tuned the movement and camera. Fixed a player that popped into the air crossing tile seams and hovered against wall corners, with ground snapping and by blocking sideways input into walls while airborne, and added <strong>coyote time</strong>. Gave the camera a dead zone that follows a fall at once but holds still through an ordinary jump, and drew the fireball's aiming arc by stepping it forward the same way the physics engine does, so the line shows exactly where the shot will go.</li>
+            <li>Added the feedback that makes it feel good to play: a shared library of <strong>pixel-sized particles</strong> (pebbles, splashes, steam, embers, ice chips) sized to the art's pixel grid, which keep drifting after the crate that made them has burned away; a red hit flash drawn as an unlit copy of the current frame, because Unity's lit sprite shader ignores sprite color; and a title screen where pressing Play sends a gust of wind and snow that blows out the tower's flame.</li>
+          </ul>
+          <div class="downloads">
+            <a class="dl" href="https://greasy-fries.itch.io/lightbound" target="_blank" rel="noopener">
+              <svg class="ic" aria-hidden="true"><use href="#i-download"></use></svg>
+              Download <span class="dl-meta">itch.io</span>
+            </a>
+          </div>
+
+          <div class="controls">
+            <p class="controls-head">Controls</p>
+            <dl class="control-list">
+              <div class="control">
+                <dt>Move</dt>
+                <dd><kbd>A</kbd><kbd>D</kbd></dd>
+              </div>
+              <div class="control">
+                <dt>Jump</dt>
+                <dd><kbd>Spacebar</kbd><span class="or">&middot;</span><span class="control-aside">again in midair to double jump</span></dd>
+              </div>
+              <div class="control">
+                <dt>Sprint</dt>
+                <dd><kbd>Left Shift</kbd><span class="or">&middot;</span><span class="control-aside">hold; burns fire</span></dd>
+              </div>
+              <div class="control">
+                <dt>Fireball</dt>
+                <dd><kbd>Left click</kbd><span class="or">&middot;</span><span class="control-aside">hold to aim, release to throw</span></dd>
+              </div>
+              <div class="control">
+                <dt>Cancel throw</dt>
+                <dd><kbd>Caps Lock</kbd><span class="or">&middot;</span><span class="control-aside">while aiming</span></dd>
+              </div>
+              <div class="control">
+                <dt>Look around</dt>
+                <dd><kbd>Right click</kbd><span class="or">&middot;</span><span class="control-aside">hold</span></dd>
+              </div>
+              <div class="control">
+                <dt>Blink</dt>
+                <dd><kbd>E</kbd><span class="or">&middot;</span><span class="control-aside">unlocked in the story</span></dd>
+              </div>
+              <div class="control">
+                <dt>Simmer</dt>
+                <dd><kbd>S</kbd><span class="or">&middot;</span><span class="control-aside">hold on the ground; unlocked in the story</span></dd>
+              </div>
+              <div class="control">
+                <dt>Burn kindling</dt>
+                <dd><kbd>Q</kbd><span class="or">&middot;</span><span class="control-aside">heals, or relights you when downed</span></dd>
+              </div>
+              <div class="control">
+                <dt>Pause</dt>
+                <dd><kbd>Esc</kbd></dd>
+              </div>
+              <div class="control">
+                <dt>Restart</dt>
+                <dd><kbd>R</kbd><span class="or">&middot;</span><span class="control-aside">on the death screen</span></dd>
+              </div>
+              <div class="control">
+                <dt>Debug mode</dt>
+                <dd><kbd>1</kbd><span class="or">&middot;</span><span class="control-aside">all powers, invincible</span></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="tags">
+            <span class="tag">Unity</span>
+            <span class="tag">C#</span>
+            <span class="tag">URP</span>
+            <span class="tag">Game Feel</span>
+            <span class="tag">Level Design</span>
+            <span class="tag">Playtesting</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry">
+        <div class="entry-rail">
+          Fall 2026
           <span class="place">Solo &middot; Unity</span>
         </div>
         <div>
